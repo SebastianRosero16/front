@@ -1,0 +1,10 @@
+.store-page {
+  min-height: 100vh;
+  padding: var(--spacing-2xl) 0;
+}
+
+@media (max-width: 768px) {
+  .store-page {
+    padding: var(--spacing-lg) 0;
+  }
+}

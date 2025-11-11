@@ -1,0 +1,10 @@
+.orders-page {
+  min-height: 100vh;
+  padding: var(--spacing-2xl) 0;
+}
+
+@media (max-width: 768px) {
+  .orders-page {
+    padding: var(--spacing-lg) 0;
+  }
+}
